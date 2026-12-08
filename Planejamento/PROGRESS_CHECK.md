@@ -82,7 +82,7 @@
 | 4.3 | Industrialização 1930–1945 (ISI) | ✅ Completo | Crise da Economia Cafeeira e Deslocamento do Centro Dinâmico.md, O Primeiro Governo Vargas (1930-1945).md | Deslocamento do centro dinâmico e política keynesiana de defesa da renda (tese de Furtado e revisionistas Pelaez e Dean), crise externa e controles cambiais (monopólio cambial do BB, moratórias e funding loan de 1931), teorias da industrialização (choques adversos x induzida por exportações), política fiscal e monetária, boom de 1934–37 (comércio de compensação com a Alemanha, acordo com os EUA), Estado Novo e economia de guerra (inflexão de 1942, Estado empresário, hostilidade dos EUA à substituição de importações) |
 | 4.4 | Década de 1950 (SALTE, Plano de Metas) | ✅ Completo | Pós-Guerra - Dutra, Vargas e Café Filho (1946-1955).md, Governo JK e Plano de Metas (1956-1960).md | Dutra (ilusão de divisas, câmbio valorizado, controles de 1947, industrialização não intencional), Plano SALTE, 2º governo Vargas (Comissão Mista, Plano Lafer, crise de 1952, Instrução 70, BNDE e Petrobras), Café Filho (Gudin, Instrução 113, Whitaker) e Plano de Metas (diagnósticos, objetivos, pontos de estrangulamento/germinação, investimento planejado, papel do Estado, reforma cambial de 1957, tripé, arranjo SUMOC-BB-Tesouro, Programa de Estabilização Monetária, resultados e problemas) |
 | 4.5 | Período 1962–1967 (PAEG) | ✅ Completo | Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md, O Governo Autoritário e as Reformas do PAEG (1964-1967).md | Jânio e Jango (Instrução 204, parlamentarismo, Plano Trienal, crise de 1964, teorias do PSI e da crise) e o PAEG (diagnóstico e gradualismo, política monetária, redução do déficit e correção monetária, fórmula salarial, reformas tributária, monetária-financeira e do setor externo, resultados e leitura de Lara Resende) |
-| 4.6 | Retomada 1968–1973 (Milagre, I PND) | | | Sem anotação de aula ainda |
+| 4.6 | Retomada 1968–1973 (Milagre, I PND) | ✅ Completo | O Milagre Econômico Brasileiro (1968-1973).md | Política de Delfim Netto (inflação de custos, CIP, juros tabelados, expansão monetária, minidesvalorizações), PED e I PND, estatais, paradoxos do milagre (Hermann, contas externas), modernização conservadora, fatores do crescimento, endividamento externo e críticas |
 | 4.7 | Desaceleração e II PND | | | Sem anotação de aula ainda |
 | 4.8 | Crise dos anos 1980 | | | Sem anotação de aula ainda |
 | 4.9 | Anos 1990 (abertura, Plano Real) | | | Sem anotação de aula ainda |
@@ -96,4 +96,4 @@
 |---------|----------|---------|-----------|-----------------|
 | Direito Interno | 7 | 5 | 2 | 14 |
 | Direito Internacional | 10 | 8 | 3 | 21 |
-| Economia | 12 | 4 | 7 | 23 |
+| Economia | 13 | 4 | 6 | 23 |

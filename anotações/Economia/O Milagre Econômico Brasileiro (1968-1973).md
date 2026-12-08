@@ -1,0 +1,265 @@
+# O Milagre Econômico Brasileiro (1968-1973)
+
+## Contexto
+
+- Arthur da Costa e Silva 15/3/1967-31/8/1969
+- Junta Militar (2 meses)
+  - General Aurélio de Lira Tavares
+  - Almirante Augusto Rademaker
+  - Brigadeiro Márcio de Souza e Mello
+- Emílio Médici 30/10/1969 - 15/03/1974
+- Ministros econômicos
+  - Ministério da Fazenda:
+    - Antonio Delfim Netto 1967-1974
+  - Ministério do Planejamento
+    - Hélio Beltrão 67-69
+    - João Paulo dos Reis Veloso 69-79
+
+## Características gerais do ‘milagre’
+
+- Crescimento muito acelerado
+  - Crescimento médio de 11,2% a.a. no período
+    - Foi crescendo, iniciando em 9,8% em 68 e terminando em 14% em 1973
+  - Forte expansão na produção de BCD e expansão menos intensa de bens de capital
+  - Taxa de investimentos passou de 15% entre 64-67 para cerca de 20%
+- Inflação em queda
+- Superávit no BP
+- Setores líderes de crescimento
+  - Bens de consumo duráveis (principalmente)
+  - Bens de Capital (mais lento que BCD)
+  - Construção Civil
+- Grande intervenção do Estado na economia
+- Termo ‘milagre econômico’ associado ao aparente paradoxo
+  - Crescimento com redução de inflação
+  - Crescimento com melhora no BP
+
+## Política econômica do milagre
+
+- Ministro Delfim Netto
+  - Mudança no diagnóstico da inflação:
+    - No PAEG era vista principalmente a demanda como causa para a inflação
+    - Delfim Netto entende que o PAEG fez um ótimo trabalho contraindo a demanda, mas que os custos ainda estavam causando a inflação
+      - Custos apontados:
+      - Custos salariais: manutenção da política salarial do período anterior
+      - Custos com encargos financeiros: controle de taxas de juros
+  - Criação da Comissão Interministerial de Preços (CIP)
+    - Responsável por avaliar pedidos de reajustes de preços dos setores da economia
+    - Sucessora do CONEP (Comissão Nacional de Estímulo à Estabilização de Preços) com uma formação bem parecida
+  - Guinada com relação à política econômica do PAEG:
+    - Políticas fiscais, monetárias e creditícias passam a ser expansionistas
+    - No PAEG essas políticas foram contracionistas, em especial a fiscal
+- Facilitada pelas reformas realizadas pelo PAEG
+- Concentração do poder decisório sobre a política econômica no Ministério da Fazenda
+- Política monetária e creditícia expansionista
+  - Expansão monetária de 14% a.a. entre 68 e 73
+  - Forte expansão de crédito ao setor privado
+- Tabelamento de juros pelo BACEN
+- Controle de preços com a ampliação das atribuições dos órgãos de controle:
+  - CONEP (substituída pela CIP) e SUNAB
+    - SUNAB: Superintendência Nacional de Abastecimento
+- A partir de meados de 68 foi estabelecido o regime de minidesvalorizações cambiais
+  - Desvalorizações pequenas, mas com mais constância
+  - Seguia a teoria da paridade de poder de compra
+    - A moeda doméstica era desvalorizada frequentemente (em média a cada 45 dias, não havia data programada ), de acordo com o diferencial entre a inflação doméstica e a dos EUA, para evitar a apreciação da taxa de câmbio real
+    - Na teoria, quanto mais alta a inflação doméstica em comparação com o mundo, mais valorizada seria a moeda, retirando a competitividade das exportações
+  - A política de minidesvalorizações foi mantida até 1979
+- O PED - plano estratégico de desenvolvimento (1968)
+  - Estabilização gradual da economia sem metas explícitas
+  - Fortalecimento do setor privado visando à ampliação de investimentos
+  - Ampliação do mercado interno de bens de consumo duráveis
+  - Aumento da participação de empresas estatais nos investimentos em infraestrutura para não comprometer metas fiscais
+    - Empresas estatais não tinham ainda orçamento, então não entravam no cálculo do resultado do setor público
+    - O governo poderia fazer um grande gasto com as estatais que não afetaria o resultado primário do setor público (déficit público).
+- Política fiscal: ação das empresas estatais e do governo
+  - Efeito positivo decorrente da reforma tributária do PAEG
+    - Aumentou a carga tributária muito rapidamente
+  - Ganho de eficiência do sistema de arrecadação
+  - Redução do custeio do setor público e do déficit
+    - Demissão de servidores e redução do salário real dos servidores
+  - Finanças estaduais e municipais sob controle federal
+    - Foram criados os fundos de participação para estados e municípios (que seriam repassados aos estados e municípios pelo gov federal)
+      - Era tudo centralizado pelo gov. federal
+  - I PND (1972-1974) pautado por uma política de desenvolvimento regional
+    - Integração nacional
+      - Nordeste e Amazônia (construção das rodovias Transamazônica e Cuiabá-Santarém)
+  - Estatização
+    - Expansão das holdings estatais:
+      - Telebrás
+      - Siderbrás
+      - Petrobras
+      - Eletrobras
+      - Embratel
+    - Proliferação de subsidiárias nos vários níveis do governo
+    - Lembrando que estatais não estavam incluídas no cálculo do resultado do setor público
+      - Seriam apenas incluídas em 1979 com a criação do SEST (Secretaria de Controle das Empresas Estatais)
+      - Se tivesse sido incluído, o resultado primário teria sido bem menor no período
+
+## Características do milagre
+
+- No que se refere ao aparente paradoxo entre a conjuntura e a teoria (curva de Phillips), 4 fatores são apontados por Jennifer Hermann:
+  - Professora da UFRJ
+  - Traz explicação de como o milagre econômico contrariou a curva de Phillips
+- Os 4 fatores
+  - 1. Capacidade ociosa acumulada entre 1962-1967
+    - Com a capacidade ociosa era possível aumentar a produção sem investir muito, ou seja, sem pressionar os preços
+  - 2. Controle de preços e juros
+    - Controle de preços pelo CIP
+    - De juros pelo BACEN
+  - 3. Política salarial que resultou em queda de salários, amenizando o conflito distributivo
+    - Salário vs. lucros
+    - Governo arbitrou em desfavor dos trabalhadores, impedindo que a inflação fosse repassada aos salários
+      - Diminuição do salário real
+  - 4. Incentivos ao aumento de produção agrícola e de alimentos
+    - Subsídios à produção possibilitaram
+- No que se refere ao aparente paradoxo entre crescimento e a melhora no BP: ‘teoria da absorção interna’ e Modelo ‘Mundell-Fleming, IS-LM-BP’
+  - Geralmente, quando temos uma expansão da demanda doméstica (IS) isso acaba implicando no déficit do BP (aumento das importações)
+- Os 6 fatores
+  - 1. Forte expansão da liquidez internacional
+    - Período dos eurodólares
+      - EUA tendo déficits persistentes na BP, fazendo com que os dólares estejam sendo guardados como reservas por outros países
+        - Empréstimos de dólares sendo ofertados por bancos de todo mundo
+          - Poderia tomar empréstimo em dólar de banco europeu
+- 2. Gov contava com apoio dos EUA
+  - Facilitava entrada de investimento estrangeiro
+- 3. Contas externas favorecidas pelo aumento do preço externo das commodities que o Brasil exporta
+  - Melhora nos termos de troca entre o Brasil e o resto do mundo
+    - 4. No período houve uma forte expansão do comércio internacional
+      - Aumento da demanda pelas exportações brasileiras
+    - 5. Aumento significativo do investimento externo direto
+      - Fase de expansão das multinacionais, o Brasil recebeu boa parte disso
+    - 6. Estímulo à exportação de produtos manufaturados
+      - O governo diretamente dava linhas de crédito e isenções fiscais para estimular as exportações
+      - Exportações cresceram 275%
+        - Exportações de manufaturados cresceram 639%
+          - Aumentou a participação nas exportações totais
+      - Importações cresceram 330%
+      - Aumento de quantidade e preços de importações e exportações
+
+## Agricultura e pecuária: modernização conservadora
+
+- Fortes incentivos do governo ao aumento da produtividade na agropecuária
+  - Sistema Nacional de Crédito rural (criado no PAEG)
+  - Programa de garantia de preços mínimos
+    - Garantir um piso de preços para a agricultura
+  - Incentivo à mecanização e quimificação
+    - Rápida elevação do uso de tratores e fertilizantes
+    - Para aumentar a produtividade
+  - Importante papel desenvolvido pela Embrapa no setor de pesquisas e apoio técnico
+    - Expansão da fronteira agrícola na região centro-oeste
+    - Possibilitou o plantio de soja no Cerrado com técnicas de plantio
+  - Formação dos complexos agroindustriais
+    - Interligação entre a indústria e a agricultura
+- Críticas ao processo de modernização conservadora
+  - Estes avanços na agropecuária se fizeram de forma a reforçar a concentração da renda e da riqueza
+    - Não houve reforma agrária, predominando as grandes propriedades rurais (latifúndios)
+      - Reforma agrária estava prevista nas reformas de base de Jango, mas era vista como comunista
+    - Mecanização levou ao desemprego, êxodo rural e precarização das condições de trabalho no campo
+      - Aumento do trabalho temporário (boias-frias)
+    - Elevados ganhos de produtividade não se refletiram em melhora das condições de vida do trabalhador rural
+      - Legislação trabalhista não incluía os trabalhadores rurais
+
+## Fatores do crescimento
+
+- 1. Contexto internacional favorável
+  - Crescimento das exportações
+    - Crescimento da economia e do comércio mundial
+    - Ganhos nos termos de troca
+    - Diversificação das exportações
+      - Aumentando manufaturados
+    - Financiamento às exportações pelo gov
+      - BEFIEX/FINEX
+    - Incentivos fiscais
+    - Política cambial
+      - Minidesvalorizações impedindo valorização do câmbio real
+    - Taxa média de crescimento do valor corrente das exportações entre 67 e 73 foi de 24%
+      - Volume de vendas externas teve um incremento de 13% a.a.
+    - O bom desempenho das exportações foi favorecido pela atuação das diversas empresas multinacionais que iniciaram ou ampliaram suas atividades no período
+    - Houve melhora no índice dos termos de troca do Brasil
+      - Cálculo: Preços das exportações/ preços das importações
+      - O Brasil tinha 104 em 67 e foi para 120 em 1973
+  - Importações de bens de capital passaram de 900 milhões de dólares em 1970 para 2,1 bilhões de dólares em 1973
+    - Aumento de bens de capital
+  - Manufaturados passaram a representar em 1973 cerca de 30% das exportações
+  - A maior preocupação com importações era o petróleo
+    - Com o aumento da indústria era necessário importar mais petróleo
+  - As reservas cambiais atingiram em 1973 a marca de 6,4 bilhões de dólares
+    - Posição bem confortável
+  - Dívida externa bruta chegou a 12,5 bilhões de dólares
+    - Dívida líquida (que é a bruta menos as reservas) chegou a 6,1
+    - Forte crescimento do endividamento externo no período
+      - Transações correntes eram déficitárias
+  - Grande oferta de dólares no mercado mundial
+    - Ótimas condições de financiamento (juros baixos)
+    - Euromercado (bancos europeus ofertando dólares)
+  - Resolução 63 do CMN (Conselho Monetário Nacional)
+    - Permitia que bancos captassem recursos no exterior e repassassem para empresas internas
+  - Lei 4.131
+    - Permitia que empresas tomassem empréstimos diretamente com bancos externos
+  - Dívida externa
+    - Em 1967 era 3,2 bilhões de dólares
+    - Em 1973 chega a 12,5 bilhões de dólares
+    - Mudança na composição da dívida
+      - Empréstimos de fontes de financiamento privadas foram de 26% em 1967 para 65% em 1973
+        - Caem empréstimos de fontes multilaterais, como agências e bancos mundiais (FMI, por exemplo)
+      - Empresas públicas foram as grandes responsáveis pelo aumento dos empréstimos externos de fontes privadas
+      - A partir de 1972 começaram as emissões de títulos da dívida pública (bonds) a serem vendidos no exterior
+        - Contudo, não foram suficientes para esterilizar a elevação dos custos associados ao serviço da dívida
+  - Grande crescimento dos investimentos externos diretos
+    - 1968: 150 milhões de dólares
+    - 1972: 318
+    - 1973: 940
+- 2. Reformas institucionais do período anterior
+  - Estabilidade econômica
+    - Houve redução do déficit público e da inflação
+      - Recuperou a capacidade de investimento da economia pela redução do déficit mas principalmente pelo aumento na arrecadação tributária
+  - Reforma tributária
+    - Sistema fiscal mais eficiente e racional
+    - Maior arrecadação
+  - Reformas financeiras
+    - Criação das ORTNs
+      - Obrigações reajustáveis do Tesouro Nacional
+        - Permitia que o governo começasse a se financiar através de títulos da dívida pública (bonds)
+        - Contornava a lei da usura que limitava os juros em 12% (que tornava os juros dos bonds negativos já que a inflação era superior a 12%)
+    - Crédito ao consumidor
+      - Expandiu o crédito ao consumidor para que esses pudessem comprar bens de consumo duráveis
+        - Que antes não eram acessíveis ao mercado consumidor brasileiro
+    - Sistema Financeiro da Habitação
+      - Banco Nacional da Habitação
+      - Estimulou a construção civil
+    - Sistema Nacional de Crédito Rural
+      - Criou mecanismos para impulsionar o crédito à agricultura
+        - Ajudou a mecanização e quimificação, auxiliando na produtividade da agropecuária
+- 3. Capacidade ociosa herdada do período anterior
+- 4. Política econômica expansionista do Delfim Netto
+  - Política monetária e creditícia expansionista
+    - Impulsionou a produção, principalmente pela capacidade ociosa deixada pelo período anterior
+  - Retomada dos investimentos públicos
+    - Administração direta
+    - Empresas estatais
+      - Criação de várias novas estatais e subsidiárias
+  - Política de estímulo às exportações
+  - Políticas de controle de preços
+    - SUNAB e CIP
+
+## Principais críticas ao ‘milagre’ econômico
+
+- Milagre que não foi
+  - Muito de política econômica e contexto externo favorável
+  - Autoritarismo, muitas políticas que só poderiam ser implementadas nesse contexto
+    - Como controle de preços
+- Aumento da dependência externa
+  - Maior dependência de insumos importados
+    - Petróleo e aço principalmente
+  - Grande aumento da dívida externa
+- Crescimento desequilibrado
+  - Indústria x agricultura
+    - Indústria muito à frente da agricultura
+      - Por mais que a agricultura se modernizasse, o fazia de forma conservadora
+  - Bens de consumo duráveis x bens de produção
+    - Consumo durável cresceu muito rápido
+    - Bens de produção não cresceram tanto, aumentando ainda mais a dependência externa
+  - Concentração de renda
+    - Modelo de crescimento “excludente”
+    - Modernização conservadora no campo
+      - Beneficiava os latifúndios já que não houve reforma agrária
+    - Principais beneficiados: empresários e classe média

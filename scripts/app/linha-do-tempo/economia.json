@@ -572,5 +572,54 @@
     "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
    }
   ]
+ },
+ {
+  "id": "lt-ec-milagre",
+  "materia": "Economia",
+  "titulo": "O milagre econômico",
+  "eventos": [
+   {
+    "ano": 1967,
+    "d": "1967",
+    "t": "Costa e Silva toma posse e Delfim Netto assume a Fazenda",
+    "chave": "15/3/1967",
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   },
+   {
+    "ano": 1968,
+    "d": "1968",
+    "t": "Lançado o Plano Estratégico de Desenvolvimento e adotadas as minidesvalorizações",
+    "chave": "plano estratégico de desenvolvimento (1968)",
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   },
+   {
+    "ano": 1969,
+    "d": "1969",
+    "t": "Após uma Junta Militar, Médici assume a presidência",
+    "chave": "30/10/1969",
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   },
+   {
+    "ano": 1972,
+    "d": "1972",
+    "t": "Começam as emissões de títulos da dívida pública no exterior",
+    "chave": "A partir de 1972",
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   },
+   {
+    "ano": 1974,
+    "d": "1974",
+    "t": "Termina o governo Médici",
+    "chave": "15/03/1974",
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   },
+   {
+    "ano": 1979,
+    "d": "1979",
+    "t": "A SEST passa a incluir as estatais no cálculo do setor público",
+    "chave": "SEST",
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   }
+  ]
  }
 ]

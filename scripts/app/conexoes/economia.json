@@ -1573,5 +1573,149 @@
     "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
    }
   ]
+ },
+ {
+  "id": "ec-milagre-politica",
+  "materia": "Economia",
+  "item": "4.6",
+  "titulo": "Milagre: política econômica",
+  "grupos": [
+   {
+    "tema": "Governo no período",
+    "termos": [
+     "Costa e Silva",
+     "Médici",
+     "Delfim Netto",
+     "Reis Veloso"
+    ],
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   },
+   {
+    "tema": "Controle de preços e juros",
+    "termos": [
+     "CIP",
+     "CONEP",
+     "SUNAB",
+     "Tabelamento de juros"
+    ],
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   },
+   {
+    "tema": "Holdings estatais",
+    "termos": [
+     "Telebrás",
+     "Siderbrás",
+     "Petrobras",
+     "Eletrobras"
+    ],
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   },
+   {
+    "tema": "Integração nacional",
+    "termos": [
+     "Nordeste",
+     "Amazônia",
+     "Transamazônica",
+     "Cuiabá-Santarém"
+    ],
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   }
+  ]
+ },
+ {
+  "id": "ec-milagre-setor-externo",
+  "materia": "Economia",
+  "item": "4.6",
+  "titulo": "Milagre: crescimento e contas externas",
+  "grupos": [
+   {
+    "tema": "Cenário externo favorável",
+    "termos": [
+     "Eurodólares",
+     "Termos de troca",
+     "Comércio internacional",
+     "Investimento externo direto"
+    ],
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   },
+   {
+    "tema": "Fatores de Hermann",
+    "termos": [
+     "Capacidade ociosa",
+     "Controle de preços",
+     "Política salarial",
+     "Subsídios à produção"
+    ],
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   },
+   {
+    "tema": "Canais de endividamento",
+    "termos": [
+     "Resolução 63",
+     "Lei 4.131",
+     "Euromercado",
+     "Bonds"
+    ],
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   },
+   {
+    "tema": "Reformas do período anterior",
+    "termos": [
+     "ORTNs",
+     "Crédito ao consumidor",
+     "Sistema Financeiro da Habitação",
+     "Reforma tributária"
+    ],
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   }
+  ]
+ },
+ {
+  "id": "ec-milagre-campo-e-criticas",
+  "materia": "Economia",
+  "item": "4.6",
+  "titulo": "Milagre: campo e críticas",
+  "grupos": [
+   {
+    "tema": "Modernização no campo",
+    "termos": [
+     "Mecanização",
+     "Quimificação",
+     "Embrapa",
+     "Preços mínimos"
+    ],
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   },
+   {
+    "tema": "Efeitos sociais no campo",
+    "termos": [
+     "Êxodo rural",
+     "Boias-frias",
+     "Desemprego",
+     "Latifúndios"
+    ],
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   },
+   {
+    "tema": "Críticas ao milagre",
+    "termos": [
+     "Dependência externa",
+     "Concentração de renda",
+     "Autoritarismo",
+     "Crescimento desequilibrado"
+    ],
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   },
+   {
+    "tema": "Setores líderes e correlatos",
+    "termos": [
+     "Bens de consumo duráveis",
+     "Bens de Capital",
+     "Construção Civil",
+     "Exportações de manufaturados"
+    ],
+    "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
+   }
+  ]
  }
 ]
