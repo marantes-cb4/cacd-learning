@@ -318,6 +318,34 @@
     "chave": "Celso Furtado",
     "fonte": "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md",
     "exp": "O plano combinava medidas ortodoxas de curto prazo com reformas de base de longo prazo."
+   },
+   {
+    "q": "Primeiro presidente do regime autoritário, em cujo governo foi lançado o PAEG.",
+    "r": "Castello Branco",
+    "chave": "Castello Branco",
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md",
+    "exp": "Teve Roberto Campos no Planejamento e Bulhões na Fazenda."
+   },
+   {
+    "q": "Ministro da Fazenda do governo que lançou o Programa de Ação Econômica, ao lado de Roberto Campos no Planejamento.",
+    "r": "Octávio Gouvêa de Bulhões",
+    "chave": "Bulhões",
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md",
+    "exp": "O PAEG combinou estabilização gradualista e reformas institucionais."
+   },
+   {
+    "q": "Dá nome à fórmula de reajuste salarial baseada no salário real médio, na produtividade e no resíduo inflacionário.",
+    "r": "Simonsen",
+    "chave": "Simonsen",
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md",
+    "exp": "Como a inflação prevista era subestimada, os salários reais caíram mais que o previsto."
+   },
+   {
+    "q": "Concluiu que a ortodoxia do PAEG servia mais para recuperar a confiança do capital estrangeiro do que para conter a inflação.",
+    "r": "Lara Resende",
+    "chave": "Lara Resende",
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md",
+    "exp": "A restrição do BP exigia poupança externa; as reformas abriram espaço a novo ciclo de crescimento."
    }
   ]
  },

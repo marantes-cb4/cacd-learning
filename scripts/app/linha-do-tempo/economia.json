@@ -516,5 +516,61 @@
     "fonte": "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
    }
   ]
+ },
+ {
+  "id": "lt-ec-paeg",
+  "materia": "Economia",
+  "titulo": "Instituições monetárias antes e depois do PAEG",
+  "eventos": [
+   {
+    "ano": 1933,
+    "d": "1933",
+    "t": "Lei da Usura fixa teto para a taxa de juros",
+    "chave": "Lei da Usura (1933)",
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   },
+   {
+    "ano": 1964,
+    "d": "1964",
+    "t": "Unificação do sistema cambial, com forte desvalorização da taxa oficial",
+    "chave": "Abril de 64",
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   },
+   {
+    "ano": 1966,
+    "d": "1966",
+    "t": "Política monetária passa a ter contração significativa dos meios de pagamento",
+    "chave": "1966",
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   },
+   {
+    "ano": 1967,
+    "d": "1967",
+    "t": "É lançado o cruzeiro novo",
+    "chave": "cruzeiro novo",
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   },
+   {
+    "ano": 1976,
+    "d": "1976",
+    "t": "Criação da Comissão de Valores Mobiliários",
+    "chave": "1976",
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   },
+   {
+    "ano": 1986,
+    "d": "1986",
+    "t": "Deixa de funcionar a Conta-Movimento entre Banco do Brasil e Banco Central",
+    "chave": "1986",
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   },
+   {
+    "ano": 1988,
+    "d": "1988",
+    "t": "Conta Única do Tesouro passa para o Banco Central",
+    "chave": "Conta Única do Tesouro",
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   }
+  ]
  }
 ]

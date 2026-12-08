@@ -2,17 +2,28 @@
  "chave": "ec4-5-periodo-1962-1967-paeg",
  "materia": "Economia",
  "item": "4.5",
- "status": "parcial",
- "titulo": "Item 4.5 · Período 1962–1967 (PAEG) (parcial)",
- "descricao": "Governos Jânio Quadros e Goulart: Instrução 204, parlamentarismo, Plano Trienal, crise de 1964 e teorias do PSI e da crise dos anos 60.",
+ "status": "completo",
+ "titulo": "Item 4.5 · Período 1962–1967 (PAEG)",
+ "descricao": "Jânio e Goulart (Instrução 204, Plano Trienal) e o PAEG: combate à inflação, reformas tributária, financeira e externa.",
  "notas": [
-  "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md",
+  "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
  ],
  "palavras": [
+  [
+   "PAEG",
+   "Programa de Ação Econômica do Governo, lançado sob Castello Branco",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
   [
    "ESTAGFLACAO",
    "Combinação de economia estagnada com inflação alta, vista no período 1961-1965",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "CASTELLO",
+   "Primeiro presidente do regime autoritário: ___ Branco",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "JANIO",
@@ -20,9 +31,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "CAMPOS",
+   "Roberto ___, ministro do Planejamento do plano anti-inflacionário",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "SUMOC",
    "Autoridade monetária que editou a Instrução 204 em 1961",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "BULHOES",
+   "Ministro da Fazenda Octávio Gouvêa de ___",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "CAMBIO",
@@ -30,9 +51,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "GRADUALISMO",
+   "Estratégia oposta ao tratamento de choque",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "LETRAS",
    "Título de crédito que o importador passou a receber no lugar da espera pelas divisas: ___ de Importação",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "DISTRIBUTIVO",
+   "Conflito ___: parcelas desejadas somam mais que o produto",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "CAFE",
@@ -40,9 +71,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "SIMONSEN",
+   "Autor associado à fórmula de reajuste salarial",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "TRIGO",
    "Importação preferencial, junto com o petróleo, cujo preço em cruzeiros subiu com a desvalorização do câmbio de custo",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "RESIDUO",
+   "Metade da inflação prevista, na fórmula salarial: ___ inflacionário",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "PETROLEO",
@@ -50,9 +91,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "INDEXACAO",
+   "Reajuste automático para preservar o poder de compra",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "REESCALONAMENTO",
    "Postergação de pagamentos da dívida externa negociada em 1961 com credores norte-americanos e europeus",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "INERCIAL",
+   "Inflação que se mantém alta por causa dos reajustes automáticos",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "CUBA",
@@ -60,9 +111,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "USURA",
+   "Lei de 1933 que limitava os juros a 12% ao ano",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "URSS",
    "Potência com a qual a política externa independente promoveu aproximação",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "TITULOS",
+   "Papéis da dívida pública que ganharam correção e ficaram atraentes",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "DESCOLONIZACAO",
@@ -70,9 +131,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "CORRETIVA",
+   "Inflação gerada ao realinhar preços públicos",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "RENUNCIA",
    "Ato de Jânio em agosto de 1961 que derrubou seu programa de estabilização",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "CASCATA",
+   "Tipo de tributo que incide a cada transação sobre o valor total, substituído na reforma",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "PARLAMENTARISMO",
@@ -80,9 +151,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "REGRESSIVA",
+   "Crítica à estrutura tributária: pesa proporcionalmente mais sobre os pobres",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "TANCREDO",
    "Primeiro-ministro do primeiro gabinete de Jango",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "ICM",
+   "Imposto estadual sobre circulação de mercadorias",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "MOREIRASALLES",
@@ -90,14 +171,9 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
-   "COMPULSORIO",
-   "Depósito exigido sobre depósitos à vista dos bancos privados e elevado de 24% para 28% no Plano Trienal",
-   "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
-  ],
-  [
-   "REMESSA",
-   "___ de lucros: lei que limitava o envio ao exterior, regulamentada em janeiro de 1964",
-   "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+   "ISS",
+   "Imposto municipal sobre serviços",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "RFFSA",
@@ -105,9 +181,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "IPI",
+   "Imposto federal sobre produtos industrializados",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "LLOYD",
    "Empresa pública de navegação que contribuiu para o déficit público em 1962",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "IPTU",
+   "Imposto predial que ficou com os municípios",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "BROCHADO",
@@ -115,9 +201,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "FGTS",
+   "Fundo parafiscal do trabalhador que também financiou a habitação",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "PLEBISCITO",
    "Consulta que decidiu a volta do presidencialismo em janeiro de 1963",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "PASEP",
+   "Fundo que, ao lado do PIS, formou poupança compulsória",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "HERMESLIMA",
@@ -125,9 +221,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "PARAFISCAIS",
+   "Natureza dos fundos de poupança privada compulsória criados",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "DECIMOTERCEIRO",
    "Salário concedido aos trabalhadores urbanos que frustrou o controle da inflação em 1962",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "CMN",
+   "Conselho que fixa normas e diretrizes da política monetária",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "TRIENAL",
@@ -135,9 +241,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "BACEN",
+   "Executor da política monetária, herdeiro das funções da SUMOC",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "FURTADO",
    "Ministro do Planejamento que idealizou o Plano Trienal e autor da tese estagnacionista",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "COMPULSORIO",
+   "Recolhimento de reservas bancárias feito junto ao banco dos bancos",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "DANTAS",
@@ -145,9 +261,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "REDESCONTO",
+   "Operação de empréstimo do Banco Central às instituições financeiras",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "FMI",
    "Organismo que o Plano Trienal buscava agradar para conseguir acordo da dívida externa",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "CONTAMOVIMENTO",
+   "Linha automática de reservas do BC para o Banco do Brasil",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "TARIFAS",
@@ -155,9 +281,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "PROAGRO",
+   "Programa citado entre os gastos fiscais lançados no orçamento monetário",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "ORTODOXO",
    "Diagnóstico da inflação do Plano Trienal: gasto público e expansão monetária",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "FUNRURAL",
+   "Fundo ligado ao campo, de origem fiscal, administrado via orçamento monetário",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "ESTRUTURALISTA",
@@ -165,9 +301,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "SFH",
+   "Sigla do sistema criado para financiar a casa própria",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "REFORMAAGRARIA",
    "Reforma de base citada como solução para a oferta agrícola insuficiente",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "BNH",
+   "Banco repassador de recursos do sistema habitacional",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "CARVALHOPINTO",
@@ -175,9 +321,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "POUPANCA",
+   "Caderneta usada como fonte de recursos para a habitação",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "NEYGALVAO",
    "Substituto de Carvalho Pinto na Fazenda em dezembro de 1963",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "HABITACIONAL",
+   "Déficit que o sistema criado pela Lei 4380 pretendia eliminar",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "GOLPE",
@@ -185,9 +341,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "FINANCEIRAS",
+   "Sociedades voltadas ao crédito ao consumidor",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "POLARIZACAO",
    "Crescente divisão entre esquerda e conservadores antes de 1964",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "CAPITAIS",
+   "Mercado reformado pela Lei 4728: mercado de ___",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "TAVARES",
@@ -195,9 +361,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "BOLSA",
+   "Mercado de ações que viveu boom até 1971 com incentivos fiscais",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "PSI",
    "Sigla do processo que se inicia com o estrangulamento externo",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "CORRETORAS",
+   "Intermediárias subordinadas ao Bacen até a criação da CVM",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "ESTRANGULAMENTO",
@@ -205,9 +381,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "CVM",
+   "Comissão criada em 1976 para o mercado de valores mobiliários",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "DURAVEIS",
    "Bens de consumo como eletrodomésticos e automóveis, segunda etapa do PSI",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "SNCR",
+   "Sigla do sistema de crédito ao campo, com o BB como agente central",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "INTERMEDIARIOS",
@@ -215,9 +401,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "BNDE",
+   "Banco de desenvolvimento estatal voltado ao fomento de longo prazo",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "DUALISMO",
    "Tese de economia com setor moderno e setor de subsistência",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "UNIFICACAO",
+   "Fim das taxas múltiplas de câmbio",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "LATIFUNDIO",
@@ -225,9 +421,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "TARIFA",
+   "Único instrumento que passou a controlar importações, sem limites quantitativos",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "ESTAGNACIONISTA",
    "Tese que explica a crise dos anos 60 pelo esgotamento do dinamismo do PSI",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "PROEX",
+   "Crédito de estímulo aos exportadores",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "ENDOGENA",
@@ -235,9 +441,19 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "REMESSA",
+   "Lei de ___ de Lucros de Jango, revogada no novo regime",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "OCIOSA",
    "Capacidade ___: excesso gerado pelo bloco de investimentos do Plano de Metas, à frente da demanda",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "GARANTIAS",
+   "Acordo de ___ para dar segurança ao capital externo",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ],
   [
    "POPULISMO",
@@ -245,14 +461,49 @@
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "RESOLUCAO",
+   "Ato 63 do CMN que permitiu bancos captarem no exterior e repassarem",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "GUERRAFRIA",
    "Cenário externo conjuntural da crise política do período",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
   ],
   [
+   "CRUZEIRONOVO",
+   "Moeda lançada em 1967",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
    "DIVISAS",
    "Dólares que o importador só recebia meses depois no sistema anterior às letras",
    "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
+  ],
+  [
+   "FALENCIAS",
+   "Onda que atingiu empresas com o aperto de crédito, junto com concordatas",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
+   "PHILLIPS",
+   "Curva que expressa o trade-off entre inflação e desemprego",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
+   "RESENDE",
+   "Lara ___, intérprete que vê a ortodoxia como busca de confiança externa",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
+   "OCIOSIDADE",
+   "Elevação da capacidade sem uso durante o ajuste",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+  ],
+  [
+   "SALARIOS",
+   "Variável contida porque os trabalhadores eram o elo mais fraco",
+   "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
   ]
  ]
 }

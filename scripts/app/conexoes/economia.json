@@ -1429,5 +1429,149 @@
     "fonte": "Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md"
    }
   ]
+ },
+ {
+  "id": "ec-paeg-inflacao",
+  "materia": "Economia",
+  "item": "4.5",
+  "titulo": "PAEG: diagnóstico e combate à inflação",
+  "grupos": [
+   {
+    "tema": "Objetivos do PAEG",
+    "termos": [
+     "Acelerar o crescimento",
+     "Conter a inflação",
+     "Aumentar o volume de emprego",
+     "Corrigir o desequilíbrio externo"
+    ],
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   },
+   {
+    "tema": "Causas básicas da inflação",
+    "termos": [
+     "Déficit público",
+     "Política monetária e creditícia",
+     "Reajustes salariais",
+     "Conflito distributivo"
+    ],
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   },
+   {
+    "tema": "Redução do déficit",
+    "termos": [
+     "Correção monetária",
+     "Inflação corretiva",
+     "Demissão de funcionários",
+     "Reforma tributária"
+    ],
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   },
+   {
+    "tema": "Fórmula salarial",
+    "termos": [
+     "Simonsen",
+     "Salário médio real",
+     "Produtividade",
+     "Resíduo inflacionário"
+    ],
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   }
+  ]
+ },
+ {
+  "id": "ec-paeg-tributos-moeda",
+  "materia": "Economia",
+  "item": "4.5",
+  "titulo": "PAEG: reforma tributária e monetária",
+  "grupos": [
+   {
+    "tema": "Tributos e fundos criados",
+    "termos": [
+     "ICM",
+     "ISS",
+     "IPI",
+     "FGTS"
+    ],
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   },
+   {
+    "tema": "Funções do Banco Central",
+    "termos": [
+     "Emissão de moeda",
+     "Redesconto",
+     "Mercado aberto",
+     "Reservas internacionais"
+    ],
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   },
+   {
+    "tema": "Sobrevida do Banco do Brasil",
+    "termos": [
+     "Banqueiro do governo",
+     "Conta-Movimento",
+     "Orçamento monetário",
+     "Proagro"
+    ],
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   },
+   {
+    "tema": "Sistema habitacional",
+    "termos": [
+     "SFH",
+     "BNH",
+     "Letras imobiliárias",
+     "Caderneta de poupança"
+    ],
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   }
+  ]
+ },
+ {
+  "id": "ec-paeg-financeiro-externo",
+  "materia": "Economia",
+  "item": "4.5",
+  "titulo": "PAEG: sistema financeiro e setor externo",
+  "grupos": [
+   {
+    "tema": "Segmentos do sistema financeiro",
+    "termos": [
+     "Bancos comerciais",
+     "Financeiras",
+     "Bancos de investimento",
+     "BNDE"
+    ],
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   },
+   {
+    "tema": "Capital estrangeiro",
+    "termos": [
+     "Renegociação da dívida externa",
+     "Acordo de Garantias",
+     "Lei 4.131",
+     "Resolução 63"
+    ],
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   },
+   {
+    "tema": "Comércio e câmbio",
+    "termos": [
+     "Unificação do sistema cambial",
+     "Incentivos fiscais",
+     "Política tarifária",
+     "Proex"
+    ],
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   },
+   {
+    "tema": "Custos do ajuste",
+    "termos": [
+     "Falências",
+     "Concordatas",
+     "Capacidade ociosa",
+     "Desemprego"
+    ],
+    "fonte": "O Governo Autoritário e as Reformas do PAEG (1964-1967).md"
+   }
+  ]
  }
 ]
