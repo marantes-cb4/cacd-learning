@@ -83,8 +83,8 @@
 | 4.4 | Década de 1950 (SALTE, Plano de Metas) | ✅ Completo | Pós-Guerra - Dutra, Vargas e Café Filho (1946-1955).md, Governo JK e Plano de Metas (1956-1960).md | Dutra (ilusão de divisas, câmbio valorizado, controles de 1947, industrialização não intencional), Plano SALTE, 2º governo Vargas (Comissão Mista, Plano Lafer, crise de 1952, Instrução 70, BNDE e Petrobras), Café Filho (Gudin, Instrução 113, Whitaker) e Plano de Metas (diagnósticos, objetivos, pontos de estrangulamento/germinação, investimento planejado, papel do Estado, reforma cambial de 1957, tripé, arranjo SUMOC-BB-Tesouro, Programa de Estabilização Monetária, resultados e problemas) |
 | 4.5 | Período 1962–1967 (PAEG) | ✅ Completo | Governo Jânio Quadros e João Goulart - Estagnação, inflação e ruptura (1961-1964).md, O Governo Autoritário e as Reformas do PAEG (1964-1967).md | Jânio e Jango (Instrução 204, parlamentarismo, Plano Trienal, crise de 1964, teorias do PSI e da crise) e o PAEG (diagnóstico e gradualismo, política monetária, redução do déficit e correção monetária, fórmula salarial, reformas tributária, monetária-financeira e do setor externo, resultados e leitura de Lara Resende) |
 | 4.6 | Retomada 1968–1973 (Milagre, I PND) | ✅ Completo | O Milagre Econômico Brasileiro (1968-1973).md | Política de Delfim Netto (inflação de custos, CIP, juros tabelados, expansão monetária, minidesvalorizações), PED e I PND, estatais, paradoxos do milagre (Hermann, contas externas), modernização conservadora, fatores do crescimento, endividamento externo e críticas |
-| 4.7 | Desaceleração e II PND | | | Sem anotação de aula ainda |
-| 4.8 | Crise dos anos 1980 | | | Sem anotação de aula ainda |
+| 4.7 | Desaceleração e II PND | ✅ Completo | O II PND e a Crise da Dívida Externa (1974-1984).md | Governo Geisel, choque do petróleo, ajustamento x financiamento, II PND (diagnóstico, setores, financiamento e hedge cambial, descentralização), resultados e a tese da marcha forçada |
+| 4.8 | Crise dos anos 1980 | 🟡 Parcial | O II PND e a Crise da Dívida Externa (1974-1984).md | Governo Figueiredo (choques de 1979, maxidesvalorização, ajuste recessivo de 1981-83, moratória mexicana e FMI, recuperação de 1984-85, dívida interna e efeito Oliveira-Tanzi); falta o período a partir de 1985 |
 | 4.9 | Anos 1990 (abertura, Plano Real) | | | Sem anotação de aula ainda |
 | 5 | Bancos digitais e meios de pagamento | | | Sem anotação de aula ainda |
 
@@ -96,4 +96,4 @@
 |---------|----------|---------|-----------|-----------------|
 | Direito Interno | 7 | 5 | 2 | 14 |
 | Direito Internacional | 10 | 8 | 3 | 21 |
-| Economia | 13 | 4 | 6 | 23 |
+| Economia | 14 | 5 | 4 | 23 |

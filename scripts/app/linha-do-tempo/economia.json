@@ -621,5 +621,61 @@
     "fonte": "O Milagre Econômico Brasileiro (1968-1973).md"
    }
   ]
+ },
+ {
+  "id": "lt-ec-ii-pnd-divida",
+  "materia": "Economia",
+  "titulo": "Do choque do petróleo à crise da dívida",
+  "eventos": [
+   {
+    "ano": 1971,
+    "d": "1971",
+    "t": "Termina a conversibilidade do dólar em ouro",
+    "chave": "1971: fim da conversibilidade",
+    "fonte": "O II PND e a Crise da Dívida Externa (1974-1984).md"
+   },
+   {
+    "ano": 1973,
+    "d": "1973",
+    "t": "Primeiro choque do petróleo",
+    "chave": "choque do petróleo em 1973",
+    "fonte": "O II PND e a Crise da Dívida Externa (1974-1984).md"
+   },
+   {
+    "ano": 1974,
+    "d": "1974",
+    "t": "Geisel toma posse",
+    "chave": "Posse em março de 1974",
+    "fonte": "O II PND e a Crise da Dívida Externa (1974-1984).md"
+   },
+   {
+    "ano": 1977,
+    "d": "1977",
+    "t": "Resolução 432 permite depósitos em dólar para cobrir dívidas externas",
+    "chave": "Resolução 432 (1977)",
+    "fonte": "O II PND e a Crise da Dívida Externa (1974-1984).md"
+   },
+   {
+    "ano": 1979,
+    "d": "1979",
+    "t": "Segundo choque do petróleo e disparada dos juros do Fed",
+    "chave": "1979 choques externos",
+    "fonte": "O II PND e a Crise da Dívida Externa (1974-1984).md"
+   },
+   {
+    "ano": 1982,
+    "d": "1982",
+    "t": "Moratória do México interrompe o financiamento externo",
+    "chave": "Moratória do México em 1982",
+    "fonte": "O II PND e a Crise da Dívida Externa (1974-1984).md"
+   },
+   {
+    "ano": 1984,
+    "d": "1984",
+    "t": "Inflação anual atinge 228%",
+    "chave": "228% em 1984",
+    "fonte": "O II PND e a Crise da Dívida Externa (1974-1984).md"
+   }
+  ]
  }
 ]
